@@ -1,0 +1,103 @@
+{
+  "input_file": "/home/yimazaki/workstation/md/trajectory.pdb",
+  "n_models_frames": 10,
+  "atoms_per_frame": 48795,
+  "total_residues_including_water": 15847,
+  "water_molecules": 15743,
+  "protein_residues": 102,
+  "protein_ca_atoms": 102,
+  "protein_heavy_atoms": 806,
+  "zinc_atoms": 2,
+  "nonwater_chain_atom_counts": {
+    "A": 312,
+    "B": 470,
+    "C": 312,
+    "D": 470,
+    "E": 1,
+    "F": 1
+  },
+  "protein_chain_residue_counts": {
+    "A": 21,
+    "B": 30,
+    "C": 21,
+    "D": 30
+  },
+  "ca_rmsd_last_A": 1.0451273118613758,
+  "ca_rmsd_max_A": 1.0451273118613758,
+  "heavy_rmsd_last_A": 1.2896791635883602,
+  "heavy_rmsd_max_A": 1.2896791635883602,
+  "ca_rg_mean_A": 48.73364310039308,
+  "heavy_rg_mean_A": 48.87220712011024,
+  "highest_ca_rmsf_residues": [
+    {
+      "ca_index": 22,
+      "residue": "B:PHE1",
+      "chain": "B",
+      "rmsf_A": 1.384356477074037
+    },
+    {
+      "ca_index": 73,
+      "residue": "D:PHE1",
+      "chain": "D",
+      "rmsf_A": 1.030465430851808
+    },
+    {
+      "ca_index": 23,
+      "residue": "B:VAL2",
+      "chain": "B",
+      "rmsf_A": 0.8668658165690819
+    },
+    {
+      "ca_index": 102,
+      "residue": "D:ALA30",
+      "chain": "D",
+      "rmsf_A": 0.8032350164832116
+    },
+    {
+      "ca_index": 41,
+      "residue": "B:GLY20",
+      "chain": "B",
+      "rmsf_A": 0.7637521999049224
+    },
+    {
+      "ca_index": 24,
+      "residue": "B:ASN3",
+      "chain": "B",
+      "rmsf_A": 0.7283789583875356
+    },
+    {
+      "ca_index": 74,
+      "residue": "D:VAL2",
+      "chain": "D",
+      "rmsf_A": 0.6938489318002999
+    },
+    {
+      "ca_index": 25,
+      "residue": "B:GLN4",
+      "chain": "B",
+      "rmsf_A": 0.6729762048591827
+    },
+    {
+      "ca_index": 12,
+      "residue": "A:SER12",
+      "chain": "A",
+      "rmsf_A": 0.6604800375396219
+    },
+    {
+      "ca_index": 60,
+      "residue": "C:SER9",
+      "chain": "C",
+      "rmsf_A": 0.5980888587135246
+    }
+  ],
+  "box_A": [
+    79.855,
+    79.855,
+    79.855
+  ],
+  "note_combined_rg": "The combined protein Rg is inflated by periodic-boundary wrapping; use monomer Rg and minimum-image dimer distance for interpretation.",
+  "AB_monomer_rg_mean_A": 10.447741267841625,
+  "CD_monomer_rg_mean_A": 10.298478965564039,
+  "AB_CD_center_min_image_mean_A": 18.036952194233617,
+  "AB_CD_center_raw_mean_A": 95.5171745329214
+}
